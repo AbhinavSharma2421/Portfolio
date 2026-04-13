@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abhinav Sharma Resume</title>
+  <style>
+    :root {
+      --text: #171717;
+      --muted: #555555;
+      --line: #d7d7d7;
+      --soft: #f5f5f5;
+      --accent: #222222;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Aptos", "Segoe UI", Calibri, Arial, sans-serif;
+      color: var(--text);
+      background: #ffffff;
+    }
+
+    .page {
+      width: 210mm;
+      min-height: 297mm;
+      margin: 0 auto;
+      padding: 7mm 8mm;
+    }
+
+    h1,
+    h2,
+    h3,
+    p,
+    ul {
+      margin: 0;
+    }
+
+    .header {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 10px;
+      padding-bottom: 7px;
+      border-bottom: 2px solid var(--accent);
+      margin-bottom: 8px;
+    }
+
+    .name {
+      font-size: 26px;
+      font-weight: 800;
+      letter-spacing: 0.01em;
+      line-height: 1.05;
+    }
+
+    .title {
+      margin-top: 3px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--muted);
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+    }
+
+    .summary-top {
+      margin-top: 6px;
+      font-size: 9.8px;
+      line-height: 1.32;
+      text-align: justify;
+    }
+
+    .contact-block {
+      text-align: right;
+      font-size: 9.8px;
+      line-height: 1.35;
+    }
+
+    .contact-block p + p {
+      margin-top: 2px;
+    }
+
+    .main-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.65fr;
+      gap: 10px;
+      align-items: start;
+    }
+
+    .left-column,
+    .right-column {
+      display: grid;
+      gap: 7px;
+    }
+
+    .section {
+      border: 1px solid var(--line);
+      padding: 6px 7px;
+      border-radius: 8px;
+    }
+
+    .section-title {
+      font-size: 10px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 5px;
+      padding-bottom: 3px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .list-plain {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      gap: 3px;
+      font-size: 9.6px;
+      line-height: 1.25;
+      color: var(--muted);
+    }
+
+    .skill-group + .skill-group {
+      margin-top: 6px;
+    }
+
+    .skill-group-title {
+      font-size: 9.8px;
+      font-weight: 700;
+      margin-bottom: 3px;
+      color: var(--text);
+    }
+
+    .skill-text {
+      font-size: 9.5px;
+      line-height: 1.25;
+      color: var(--muted);
+    }
+
+    .entry + .entry {
+      margin-top: 6px;
+      padding-top: 5px;
+      border-top: 1px solid #ececec;
+    }
+
+    .entry-head {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      align-items: baseline;
+    }
+
+    .entry-title {
+      font-size: 10.5px;
+      font-weight: 700;
+      line-height: 1.25;
+    }
+
+    .entry-date {
+      font-size: 9.2px;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    .entry-subtitle {
+      margin-top: 1px;
+      font-size: 9.6px;
+      font-weight: 600;
+      color: var(--muted);
+      line-height: 1.3;
+    }
+
+    .entry-summary {
+      margin-top: 2px;
+      font-size: 9.5px;
+      line-height: 1.25;
+      color: var(--muted);
+    }
+
+    ul.bullets {
+      margin-top: 3px;
+      padding-left: 13px;
+    }
+
+    ul.bullets li {
+      font-size: 9.4px;
+      line-height: 1.22;
+      margin-top: 0;
+      color: var(--text);
+    }
+
+    .edu-note {
+      margin-top: 2px;
+      font-size: 9.2px;
+      color: var(--muted);
+      line-height: 1.2;
+    }
+
+    @page {
+      size: A4;
+      margin: 0;
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="header">
+      <div>
+        <h1 class="name">Abhinav Sharma</h1>
+        <p class="title">Software Test Engineer</p>
+        <p class="summary-top">
+          Software Test Engineer with experience in web and mobile application testing, covering functional,
+          regression, API, and database validation. Strong in test design, defect tracking, and Agile delivery
+          with a focus on release quality and early bug detection.
+        </p>
+      </div>
+
+      <div class="contact-block">
+        <p>Noida, Uttar Pradesh</p>
+        <p>+91 63967 34496</p>
+        <p>abhinavsharma2421@gmail.com</p>
+        <p>linkedin.com/in/abhinav-sharma-877941202</p>
+      </div>
+    </header>
+
+    <div class="main-grid">
+      <aside class="left-column">
+        <section class="section">
+          <h2 class="section-title">Core Skills</h2>
+
+          <div class="skill-group">
+            <p class="skill-group-title">Testing</p>
+            <p class="skill-text">Manual Testing, Functional Testing, Regression Testing, Smoke Testing, Sanity Testing, Web Testing, Mobile Testing, API Testing, Gen AI Testing</p>
+          </div>
+
+          <div class="skill-group">
+            <p class="skill-group-title">Quality Engineering</p>
+            <p class="skill-text">Requirement Analysis, Test Case Design, Defect Management, Usability Testing, Release Readiness, Test Coverage Planning</p>
+          </div>
+
+          <div class="skill-group">
+            <p class="skill-group-title">Tools & Technologies</p>
+            <p class="skill-text">Java, SQL, Postman, Git, GitHub, Docker, Jenkins, Jira, Slack, Uptrace, Pulse, GrowthBook, Firebase, Flutter</p>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2 class="section-title">Certifications</h2>
+          <ul class="list-plain">
+            <li>Software Testing Principles and Fundamentals</li>
+            <li>Core Java</li>
+            <li>Data Structures and Algorithms (DSA)</li>
+            <li>SQL</li>
+            <li>HTML</li>
+            <li>CSS</li>
+          </ul>
+        </section>
+
+        <section class="section">
+          <h2 class="section-title">Education</h2>
+
+          <div class="entry">
+            <div class="entry-head">
+              <p class="entry-title">B.Tech, Computer Science Engineering</p>
+              <p class="entry-date">2020 - 2024</p>
+            </div>
+            <p class="entry-subtitle">Shri Ram Murti Smarak College of Engineering Technology & Research, Bareilly</p>
+            <p class="edu-note">Overall Percentage: 65.25% | No active backlogs | Full-time onsite</p>
+          </div>
+
+          <div class="entry">
+            <div class="entry-head">
+              <p class="entry-title">Physics, Chemistry, Mathematics</p>
+              <p class="entry-date">2019 - 2020</p>
+            </div>
+            <p class="entry-subtitle">Police Modern School, Bareilly</p>
+            <p class="edu-note">Percentage: 68.6% | Full-time onsite</p>
+          </div>
+
+          <div class="entry">
+            <div class="entry-head">
+              <p class="entry-title">Senior Secondary Education</p>
+              <p class="entry-date">2017 - 2018</p>
+            </div>
+            <p class="entry-subtitle">BBL Public School, Bareilly</p>
+            <p class="edu-note">Percentage: 74% | Full-time onsite</p>
+          </div>
+        </section>
+      </aside>
+
+      <section class="right-column">
+        <section class="section">
+          <h2 class="section-title">Professional Experience</h2>
+
+          <div class="entry">
+            <div class="entry-head">
+              <p class="entry-title">Software Test Engineer</p>
+              <p class="entry-date">Sep 2024 - Present</p>
+            </div>
+            <p class="entry-subtitle">Astrotalk Services Pvt. Ltd. | Onsite | Noida</p>
+            <ul class="bullets">
+              <li>Designed and executed 500+ test cases, 20+ test plans, and 10+ test scenarios with 99% coverage.</li>
+              <li>Performed functional, regression, smoke, sanity, UI/UX, API, performance, and cross-browser testing.</li>
+              <li>Validated REST APIs in Postman and database integrity using SQL queries.</li>
+              <li>Logged and retested defects in Jira, improving testing efficiency by 30% and reducing production defects by 25%.</li>
+            </ul>
+          </div>
+
+          <div class="entry">
+            <div class="entry-head">
+              <p class="entry-title">Software Test Engineer Intern</p>
+              <p class="entry-date">Apr 2024 - Aug 2024</p>
+            </div>
+            <p class="entry-subtitle">Bot Shreyasi Pvt. Ltd. | Onsite | Mandi, Himachal Pradesh</p>
+            <ul class="bullets">
+              <li>Performed API testing in Postman for back-end validation and issue isolation.</li>
+              <li>Achieved 95% defect detection, 90% test coverage, and reduced testing time by 25%.</li>
+            </ul>
+          </div>
+
+          <div class="entry">
+            <div class="entry-head">
+              <p class="entry-title">Software Developer Intern</p>
+              <p class="entry-date">Jun 2023 - Jul 2023</p>
+            </div>
+            <p class="entry-subtitle">Oritso Pvt. Ltd. | Onsite | Noida</p>
+            <ul class="bullets">
+              <li>Built a travel planner app with Flutter and Firebase in a 5-member team.</li>
+              <li>Improved UI flow and supported testing and bug fixes to increase app stability.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2 class="section-title">Selected Projects</h2>
+
+          <div class="entry">
+            <div class="entry-head">
+              <p class="entry-title">Astrology Based Website & Mobile Testing</p>
+            </div>
+            <p class="entry-summary">Tested customer-facing and admin-side flows across website and mobile platforms, including registration, login, search, list management, payment gateway, and store features.</p>
+            <ul class="bullets">
+              <li>Evaluated usability, navigation, responsiveness, and overall user experience.</li>
+            </ul>
+          </div>
+
+          <div class="entry">
+            <div class="entry-head">
+              <p class="entry-title">AI Recruiter Website</p>
+            </div>
+            <p class="entry-summary">Supported testing of recruiter and candidate-facing workflows to improve quality, reliability, and release readiness.</p>
+            <ul class="bullets">
+              <li>Focused on usability, defect tracking, and smooth recruiter and candidate journeys.</li>
+            </ul>
+          </div>
+
+          <div class="entry">
+            <div class="entry-head">
+              <p class="entry-title">Trippy Trip Application</p>
+            </div>
+            <p class="entry-summary">Built and tested a travel planner mobile app using Flutter and Firebase with a 5-member team.</p>
+            <ul class="bullets">
+              <li>Added login, attractions, and travel plan creation and editing features.</li>
+            </ul>
+          </div>
+        </section>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
